@@ -1,0 +1,41 @@
+{
+  "name": "@postpug/sdk",
+  "version": "1.0.0",
+  "description": "Official zero-dependency TypeScript/Node.js SDK for PostPug SMTP Delivery, Email Sandbox, Webhooks & MCP.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --experimental-strip-types --test test/*.test.ts"
+  },
+  "keywords": [
+    "postpug",
+    "email",
+    "smtp",
+    "sandbox",
+    "transactional-email",
+    "webhooks",
+    "mcp"
+  ],
+  "homepage": "https://docs.postpug.io/developer-guide/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/postpug/postpug-sdk-nodejs.git"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
